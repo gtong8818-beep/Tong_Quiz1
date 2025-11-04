@@ -70,7 +70,7 @@ class NoteController extends Controller
     }
 
     /**
-     * Remove the specified resource from storage.
+     * jjijfdsoijgRemove the specified resource from storage.
      */
     public function destroy(Note $note)
     {
